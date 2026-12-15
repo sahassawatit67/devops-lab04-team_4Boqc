@@ -1,5 +1,5 @@
 import unittest
-from calculator import add, subtract, multiply, divide, power, modulo, average, percent
+from calculator import add, subtract, multiply, divide, power, modulo, average, percent, maximum
 
 
 class TestCalculator(unittest.TestCase):
@@ -34,6 +34,11 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(percent(25, 200), 12.5)
         with self.assertRaises(ValueError):
             percent(25, 0)
+
+    def test_maximum(self):
+        self.assertEqual(maximum([3, 9, 4]), 9)
+        with self.assertRaises(ValueError):
+            maximum([])
 
 
 if __name__ == "__main__":
