@@ -37,6 +37,8 @@ class TestCalculator(unittest.TestCase):
 
     def test_maximum(self):
         self.assertEqual(maximum([3, 9, 4]), 9)
+        with self.assertRaises(ValueError):
+            maximum([])
 
 
 if __name__ == "__main__":
