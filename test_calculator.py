@@ -22,6 +22,8 @@ class TestCalculator(unittest.TestCase):
 
     def test_modulo(self):
         self.assertEqual(modulo(7, 3), 1)
+        with self.assertRaises(ValueError):
+            modulo(7, 0)
 
 
 if __name__ == "__main__":
