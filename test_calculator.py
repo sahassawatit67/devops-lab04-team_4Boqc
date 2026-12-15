@@ -32,6 +32,8 @@ class TestCalculator(unittest.TestCase):
 
     def test_percent(self):
         self.assertEqual(percent(25, 200), 12.5)
+        with self.assertRaises(ValueError):
+            percent(25, 0)
 
 
 if __name__ == "__main__":
