@@ -24,3 +24,8 @@ def modulo(a, b):
     if b == 0:
         raise ValueError("ห้ามหารด้วยศูนย์")
     return a % b
+
+def average(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return sum(numbers) / len(numbers)
