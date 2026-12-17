@@ -1,5 +1,5 @@
 # DevOps Lab 04 - Team Calculator
-ืชื่อทีม: 4Boqc_สหายสายเกมส์
+ชื่อทีม: 4Xแบก 
 ## วิธีทํางานของทีม
 - ทุกงานเปิด Issue ก่อน
 - 1 Issue = 1 branch (feature/..., fix/..., docs/...)
