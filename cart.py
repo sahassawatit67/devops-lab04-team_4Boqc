@@ -7,4 +7,6 @@ def f(c):
     # d = t * 0.1
     return t
 def average_price(c):
+    if not c:
+        return 0
     return f(c) / len(c)
